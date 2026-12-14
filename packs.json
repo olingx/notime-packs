@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "focus",
+      "title": "🎯 FOCUS",
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Discipline is choosing between what you want now and what you want most.",
+        "One task, fully done, beats ten tasks half started.",
+        "Put the phone down. Your future is not on that screen.",
+        "Attention is your most valuable currency. Spend it on purpose.",
+        "Start with the hardest thing while your mind is fresh.",
+        "A clear next step beats a perfect plan.",
+        "Close the extra tabs. Close the extra worries. Do this one thing.",
+        "Distraction feels like rest, but it never rests you."
+      ]
+    },
+    {
+      "id": "discipline",
+      "title": "🧠 DISCIPLINE",
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Motivation gets you started. Discipline keeps you going.",
+        "Do it even when you don't feel like it. Especially then.",
+        "What you do consistently matters more than what you do occasionally.",
+        "Your future self is watching what you do right now.",
+        "Small promises kept to yourself build big self-trust.",
+        "Comfort is a quiet thief. Take your time back.",
+        "Make it a rule, not a mood.",
+        "The day you skip once is the day it gets easier to skip twice."
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "📚 GROWTH",
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "You don't have to be great to start, but you have to start to be great.",
+        "Every expert was once a beginner who refused to quit.",
+        "Learn one new thing today, however small.",
+        "Mistakes are tuition. Make sure you collect the lesson.",
+        "Growth happens outside your comfort zone, not inside it.",
+        "Read ten pages. Write ten lines. Practice ten minutes.",
+        "Ask one better question today.",
+        "Progress is quiet. Keep showing up anyway."
+      ]
+    },
+    {
+      "id": "career",
+      "title": "💼 CAREER",
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Small steps every day beat big plans you never start.",
+        "Done is better than perfect.",
+        "Ask for what you want. The worst they can say is no.",
+        "Be the person who makes the team better.",
+        "Sharpen one skill this week that your future job will need.",
+        "Do the work so well that it speaks before you do.",
+        "Reliability is a career superpower.",
+        "Update your plan, not your excuses."
+      ]
+    },
+    {
+      "id": "money",
+      "title": "💰 MONEY",
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Every dollar you don't waste today is a dollar working for you tomorrow.",
+        "A budget is telling your money where to go instead of wondering where it went.",
+        "Pay yourself first, every time.",
+        "Spend like your future self is looking over your shoulder.",
+        "Small savings, repeated, become big freedom.",
+        "Before you buy, wait a day. Most wants fade.",
+        "Track it, and you will respect it.",
+        "Earn more, waste less, and keep the difference."
+      ]
+    },
+    {
+      "id": "relationships",
+      "title": "❤️ RELATIONSHIPS",
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "The people you check in on today are the ones who'll check in on you later.",
+        "Say the thing. Send the message. Make the call.",
+        "Presence is the best gift you can give.",
+        "Listen more than you speak today.",
+        "A small kind word today can outlast a year of silence.",
+        "Thank someone today, specifically and out loud.",
+        "Be easy to forgive and slow to hold a grudge.",
+        "Show up for the people who show up for you."
+      ]
+    },
+    {
+      "id": "builder",
+      "title": "🚀 BUILDER",
+      "premium": true,
+      "active": true,
+      "quotes": [
+        "Ship the small version today. Improve it tomorrow.",
+        "Customers teach more in a week than guesses teach in a year.",
+        "Solve one real problem for one real person.",
+        "Your idea is worth nothing until someone uses it.",
+        "Build the boring parts well. That's where trust lives.",
+        "Hear the no, learn from it, and ask the next person.",
+        "Revenue is the loudest feedback.",
+        "Cut one feature. Finish one feature.",
+        "Don't wait to feel ready. Ready is built by doing.",
+        "Every great product began as an ugly first draft."
+      ]
+    },
+    {
+      "id": "health",
+      "title": "💪 HEALTH & ENERGY",
+      "premium": true,
+      "active": true,
+      "quotes": [
+        "Drink water like your life depends on it.",
+        "Stand up, stretch, breathe. Your body has been waiting.",
+        "Eat clean food every single day.",
+        "Sleep is not a luxury. It is part of the work.",
+        "Ten minutes of movement beats zero minutes of perfect plans.",
+        "Walk outside. Let your mind catch up with you.",
+        "Treat your body like the only home you'll ever own.",
+        "Energy follows habits, not wishes.",
+        "Skip the sugar crash. Choose the steady fuel.",
+        "A strong body makes a patient mind."
+      ]
+    },
+    {
+      "id": "study",
+      "title": "🎓 STUDY & EXAMS",
+      "premium": true,
+      "active": true,
+      "quotes": [
+        "Study in short, sharp blocks. Then rest properly.",
+        "Explain it out loud. If you can teach it, you know it.",
+        "Test yourself instead of rereading. Recall builds memory.",
+        "Start with the topic you've been avoiding.",
+        "Twenty focused minutes beat two scattered hours.",
+        "Sleep before the exam is worth more than one more late night.",
+        "Review yesterday's notes before you open today's.",
+        "Every page you finish is a page you no longer fear.",
+        "Don't compare your chapter one to someone else's chapter ten.",
+        "Consistency in the quiet weeks wins the loud exam day."
+      ]
+    },
+    {
+      "id": "calm",
+      "title": "🌿 CALM & GRATITUDE",
+      "premium": true,
+      "active": true,
+      "quotes": [
+        "Take one slow breath. You have more time than your mind says.",
+        "Name three things you're grateful for right now.",
+        "You can't control everything. You can control your next move.",
+        "Rest is part of progress, not a break from it.",
+        "Let the small stress go. Keep your energy for what matters.",
+        "Today is enough to work with. Start where you are.",
+        "Pause before you react. Choose your response.",
+        "Appreciate what you have while you build what you want.",
+        "A calm mind sees the next step clearly.",
+        "Be kind to yourself. You are doing more than you think."
+      ]
+    }
+  ]
+}
