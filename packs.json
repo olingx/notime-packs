@@ -1,9 +1,37 @@
 {
-  "version": 1,
+  "version": 2,
   "packs": [
+    {
+      "id": "motivation",
+      "title": "🔥 MOTIVATION",
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": true,
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "You are one decision away from a different day.",
+        "Start before you feel ready. Readiness shows up after you begin.",
+        "Small progress is still progress. Take the next step.",
+        "Don't wait for motivation. Build momentum with one tiny action.",
+        "Your effort today is a gift to the person you'll be next year.",
+        "Hard days are building days. Keep going.",
+        "Nobody is coming to do it for you, and that is your power.",
+        "Be proud of the work nobody sees yet.",
+        "You've survived every hard day so far. Today is no different.",
+        "Progress over perfection, every single time.",
+        "The goal isn't to be fast. The goal is to not stop.",
+        "Make today count, even if it's only a little."
+      ]
+    },
     {
       "id": "focus",
       "title": "🎯 FOCUS",
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": true,
       "premium": false,
       "active": true,
       "quotes": [
@@ -14,12 +42,132 @@
         "Start with the hardest thing while your mind is fresh.",
         "A clear next step beats a perfect plan.",
         "Close the extra tabs. Close the extra worries. Do this one thing.",
-        "Distraction feels like rest, but it never rests you."
+        "Distraction feels like rest, but it never rests you.",
+        "Decide what matters most right now, and do only that.",
+        "Ten focused minutes can change the whole day."
+      ]
+    },
+    {
+      "id": "healthy",
+      "title": "💧 HEALTHY HABITS",
+      "kind": "Actions",
+      "start": 8,
+      "end": 20,
+      "default": true,
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Drink a glass of water now.",
+        "Stand up and stretch for one minute.",
+        "Roll your shoulders back and sit up tall.",
+        "Look at something far away for 20 seconds to rest your eyes.",
+        "Take five slow breaths, in through the nose and out through the mouth.",
+        "Walk for two minutes. Around the room counts.",
+        "Eat a fruit or a vegetable with your next meal.",
+        "Step outside for a minute of fresh air.",
+        "Unclench your jaw and relax your hands.",
+        "Put the phone down and rest your eyes for a minute.",
+        "Wash your hands and have some water.",
+        "Choose water over a sugary drink this time."
+      ]
+    },
+    {
+      "id": "affirm",
+      "title": "🌅 SELF-AFFIRMATIONS",
+      "kind": "Affirmations",
+      "start": 5,
+      "end": 11,
+      "default": true,
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "I am capable of handling whatever today brings.",
+        "I am allowed to take up space and be proud of my progress.",
+        "I choose to focus on what I can control.",
+        "I am learning and growing every day.",
+        "My effort matters, even when results take time.",
+        "I deserve rest, and I deserve success.",
+        "I speak to myself with kindness.",
+        "I am becoming the person I want to be.",
+        "I can do hard things, one step at a time.",
+        "I trust myself to make good choices today.",
+        "I am enough as I am, and I am still growing.",
+        "I let go of what I can't change and act on what I can."
+      ]
+    },
+    {
+      "id": "gratitude",
+      "title": "🙏 GRATITUDE",
+      "kind": "Reflections",
+      "start": 17,
+      "end": 23,
+      "default": true,
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Name three good things from today, however small.",
+        "Who helped you recently? Think of a way to thank them.",
+        "Be thankful for something your body did for you today.",
+        "What made you smile today? Hold on to it for a moment.",
+        "Notice one thing you have that you once wished for.",
+        "Think of a challenge that taught you something this week.",
+        "Appreciate one ordinary comfort around you right now.",
+        "Send a thank-you message to someone today.",
+        "What went better than expected today?",
+        "End the day by thanking yourself for showing up."
+      ]
+    },
+    {
+      "id": "calm",
+      "title": "🌿 CALM & BREATHING",
+      "kind": "Actions",
+      "start": 9,
+      "end": 22,
+      "default": false,
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Breathe in for four, hold for four, out for four. Repeat three times.",
+        "Drop your shoulders. Let your hands go loose.",
+        "Pause. Feel your feet on the ground.",
+        "Name five things you can see right now.",
+        "Take one slow breath before your next task.",
+        "Make your exhale longer than your inhale, three times.",
+        "Relax your forehead and your jaw.",
+        "You don't have to solve everything right now. Breathe.",
+        "Rest your eyes and listen to the sounds around you for a minute.",
+        "Gently stretch your neck from side to side."
+      ]
+    },
+    {
+      "id": "evening",
+      "title": "🌙 EVENING WIND-DOWN",
+      "kind": "Actions",
+      "start": 20,
+      "end": 24,
+      "default": false,
+      "premium": false,
+      "active": true,
+      "quotes": [
+        "Dim the lights and start slowing down.",
+        "Put the screen away for the last half hour before bed.",
+        "Write tomorrow's top three tasks, then let them go.",
+        "Get your clothes and bag ready for tomorrow.",
+        "Have some water and stretch gently.",
+        "Let go of today. You did what you could.",
+        "Keep your phone away from your pillow tonight.",
+        "Take a few slow breaths and relax your shoulders.",
+        "Think of one thing you're looking forward to tomorrow.",
+        "Go to bed at a steady time. Your future self will thank you."
       ]
     },
     {
       "id": "discipline",
       "title": "🧠 DISCIPLINE",
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": false,
       "premium": false,
       "active": true,
       "quotes": [
@@ -36,6 +184,10 @@
     {
       "id": "growth",
       "title": "📚 GROWTH",
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": false,
       "premium": false,
       "active": true,
       "quotes": [
@@ -52,6 +204,10 @@
     {
       "id": "career",
       "title": "💼 CAREER",
+      "kind": "Quotes",
+      "start": 8,
+      "end": 19,
+      "default": false,
       "premium": false,
       "active": true,
       "quotes": [
@@ -68,6 +224,10 @@
     {
       "id": "money",
       "title": "💰 MONEY",
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": false,
       "premium": false,
       "active": true,
       "quotes": [
@@ -84,6 +244,10 @@
     {
       "id": "relationships",
       "title": "❤️ RELATIONSHIPS",
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": false,
       "premium": false,
       "active": true,
       "quotes": [
@@ -100,7 +264,11 @@
     {
       "id": "builder",
       "title": "🚀 BUILDER",
-      "premium": true,
+      "kind": "Quotes",
+      "start": 0,
+      "end": 24,
+      "default": false,
+      "premium": false,
       "active": true,
       "quotes": [
         "Ship the small version today. Improve it tomorrow.",
@@ -116,27 +284,13 @@
       ]
     },
     {
-      "id": "health",
-      "title": "💪 HEALTH & ENERGY",
-      "premium": true,
-      "active": true,
-      "quotes": [
-        "Drink water like your life depends on it.",
-        "Stand up, stretch, breathe. Your body has been waiting.",
-        "Eat clean food every single day.",
-        "Sleep is not a luxury. It is part of the work.",
-        "Ten minutes of movement beats zero minutes of perfect plans.",
-        "Walk outside. Let your mind catch up with you.",
-        "Treat your body like the only home you'll ever own.",
-        "Energy follows habits, not wishes.",
-        "Skip the sugar crash. Choose the steady fuel.",
-        "A strong body makes a patient mind."
-      ]
-    },
-    {
       "id": "study",
       "title": "🎓 STUDY & EXAMS",
-      "premium": true,
+      "kind": "Actions",
+      "start": 8,
+      "end": 22,
+      "default": false,
+      "premium": false,
       "active": true,
       "quotes": [
         "Study in short, sharp blocks. Then rest properly.",
@@ -149,24 +303,6 @@
         "Every page you finish is a page you no longer fear.",
         "Don't compare your chapter one to someone else's chapter ten.",
         "Consistency in the quiet weeks wins the loud exam day."
-      ]
-    },
-    {
-      "id": "calm",
-      "title": "🌿 CALM & GRATITUDE",
-      "premium": true,
-      "active": true,
-      "quotes": [
-        "Take one slow breath. You have more time than your mind says.",
-        "Name three things you're grateful for right now.",
-        "You can't control everything. You can control your next move.",
-        "Rest is part of progress, not a break from it.",
-        "Let the small stress go. Keep your energy for what matters.",
-        "Today is enough to work with. Start where you are.",
-        "Pause before you react. Choose your response.",
-        "Appreciate what you have while you build what you want.",
-        "A calm mind sees the next step clearly.",
-        "Be kind to yourself. You are doing more than you think."
       ]
     }
   ]
